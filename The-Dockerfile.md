@@ -24,3 +24,9 @@ FROM mcr.microsoft.com/dotnet/core/runtime:2.2.7
 COPY --from=build-env /publish /publish
 WORKDIR /publish
 ENTRYPOINT ["dotnet", "api.dll"]
+
+
+
+
+// To Run:
+docker run --rm -it -p 8082:80 testing
