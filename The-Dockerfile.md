@@ -20,7 +20,7 @@ RUN dotnet test tests/tests.csproj
 RUN dotnet publish api/api.csproj -o /publish 
 
 ### # Runtime Stage
-FROM mcr.microsoft.com/dotnet/core/runtime:2.2.7
+FROM mcr.microsoft.com/dotnet/core/aspnet:2.2
 COPY --from=build-env /publish /publish
 WORKDIR /publish
 ENTRYPOINT ["dotnet", "api.dll"]
