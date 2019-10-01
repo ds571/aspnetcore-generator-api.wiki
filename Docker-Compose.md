@@ -1,7 +1,7 @@
 
 **Running:** cd into folder with docker-compose.yml and do: docker-compose up -d  
 
-**Also:** docker-compose up --force-recreate --abort-on-container-exit
+**Also:** docker-compose up --force-recreate --abort-on-container-exit  
 
 **Stopping:** docker-compose down
 
